@@ -1,0 +1,9 @@
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.aiff
+*.reapeaks
+*.DS_Store
+__pycache__/
+*.pyc
